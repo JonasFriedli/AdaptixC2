@@ -2,6 +2,10 @@ go 1.25.4
 
 use (
 	.
+	./extenders/ag_beacon_agent
+	./extenders/ag_beacon_lib
+	./extenders/ag_peinfect_service
+	./extenders/ag_stealthpalace_service
 	./extenders/beacon_agent
 	./extenders/beacon_listener_dns
 	./extenders/beacon_listener_http

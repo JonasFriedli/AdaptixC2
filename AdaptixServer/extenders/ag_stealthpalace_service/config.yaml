@@ -1,0 +1,6 @@
+extender_type: "service"
+extender_file: "ag_stealthpalace_service.so"
+ax_file: "ax_config.axs"
+
+service_name: "ag_stealthpalace"
+service_config: ""

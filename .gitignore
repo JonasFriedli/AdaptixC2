@@ -24,6 +24,18 @@ AdaptixClient/Libs/kddockwidgets/*_autogen/
 AdaptixClient/Libs/kddockwidgets/*.a
 AdaptixClient/Libs/kddockwidgets/*_export.h
 
+# CMake generated files in qlementine
+AdaptixClient/Libs/qlementine/CMakeFiles/
+AdaptixClient/Libs/qlementine/Makefile
+AdaptixClient/Libs/qlementine/cmake_install.cmake
+AdaptixClient/Libs/qlementine/lib/CMakeFiles/
+AdaptixClient/Libs/qlementine/lib/Makefile
+AdaptixClient/Libs/qlementine/lib/cmake_install.cmake
+AdaptixClient/Libs/qlementine/lib/*_autogen/
+AdaptixClient/Libs/qlementine/lib/meta_types/
+AdaptixClient/Libs/qlementine/lib/*.a
+AdaptixClient/cmake/
+
 # VSCode
 .vscode/
 #JB
